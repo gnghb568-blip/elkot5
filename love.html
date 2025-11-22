@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>متزعليش يا قلبي 🥺💕</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;}
+body,html{height:100%;width:100%;overflow:hidden;background:linear-gradient(135deg,#ff9a9e,#fad0c4);font-family:'Cairo',sans-serif;color:#fff;}
+#main{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(0,0,0,0.7);backdrop-filter:blur(20px);}
+button{background:#ff5e8e;color:#fff;font-size:28px;padding:18px 40px;border-radius:50px;border:none;cursor:pointer;box-shadow:0 15px 35px rgba(255,94,142,0.5);margin:30px 0;}
+button:active{transform:scale(0.95);}
+h1{font-size:5em;margin:20px;}
+.caption{font-size:2.3em;margin:25px 0;line-height:1.7;color:#ff5e8e;font-weight:900;}
+.box{background:#fff;color:#333;padding:30px;border-radius:30px;box-shadow:0 30px 80px rgba(0,0,0,0.5);width:92vw;max-width:520px;text-align:center;}
+.box img,.box video{width:100%;border-radius:20px;margin:20px 0;box-shadow:0 15px 40px rgba(0,0,0,0.3);}
+.final-love{color:#ff5e8e;font-size:2.6em;line-height:1.9;margin:40px 0;font-weight:900;}
+.hidden{display:none;}
+.heart{animation:beat 1.5s ease-in-out infinite;}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+</style>
+</head>
+<body>
+
+<div id="main">
+
+  <!-- متزعليش يا قلبي -->
+  <div id="sorry">
+    <h1 class="heart">متزعليش يا قلبي 🥺💔</h1>
+    <div class="box">
+      <p class="caption">
+        أنا عارف إني زعلتك.. ومش هلاقي كلام يوصف ندمي<br><br>
+        أنتِ أغلى حاجة في حياتي ومش هسمح إنك تزعلي تاني أبدًا<br>
+        أنتِ مش بس حبيبتي.. أنتِ نفسي وروحي وقلبي 💓
+      </p>
+      <button onclick="next(1)">التالي 💕</button>
+    </div>
+  </div>
+
+  <!-- الصور -->
+  <div id="slide1" class="hidden"><div class="box"><img src="https://i.ibb.co/BKGmDDWP/Whats-App-Image-2025-11-23-at-12-04-50-AM-4.jpg"><div class="caption">إطلالتك الريفية دي بتسرق القلوب 🥹🌿</div><button onclick="next(2)">التالي 🌹</button></div></div>
+  <div id="slide2" class="hidden"><div class="box"><img src="https://i.ibb.co/Y4C5wXJG/Whats-App-Image-2025-11-23-at-12-04-50-AM-3.jpg"><div class="caption">الـ heart حواليكِ زي قلبي اللي ملككِ 😍💖</div><button onclick="next(3)">التالي 💖</button></div></div>
+  <div id="slide3" class="hidden"><div class="box"><img src="https://i.ibb.co/7JTwpksW/Whats-App-Image-2025-11-23-at-12-04-50-AM-2.jpg"><div class="caption">نحن الاتنين.. أحلى صورة في الدنيا 🏠💞</div><button onclick="next(4)">التالي ✨</button></div></div>
+  <div id="slide4" class="hidden"><div class="box"><img src="https://i.ibb.co/d4T2JM36/Whats-App-Image-2025-11-23-at-12-04-50-AM-1.jpg"><div class="caption">السوارين دول رمز حبنا الأبدي 💍</div><button onclick="next(5)">التالي 💕</button></div></div>
+  <div id="slide5" class="hidden"><div class="box"><img src="https://i.ibb.co/hF5L61sQ/Whats-App-Image-2025-11-23-at-12-04-49-AM-1.jpg"><div class="caption">إيدينا مع بعض = قوة الحب 🤝❤️</div><button onclick="next(6)">التالي 🌺</button></div></div>
+  <div id="slide6" class="hidden"><div class="box"><img src="https://i.ibb.co/fYp4dwbm/Whats-App-Image-2025-11-23-at-12-04-49-AM.jpg"><div class="caption">ضحكتك دي أجمل لحن في حياتي 🥺</div><button onclick="next(7)">التالي 💌</button></div></div>
+
+  <!-- الفيديو الأول -->
+  <div id="slide7" class="hidden">
+    <div class="box">
+      <video controls poster="https://i.ibb.co/BKGmDDWP/Whats-App-Image-2025-11-23-at-12-04-50-AM-4.jpg">
+        <source src="https://files.catbox.moe/lq2423.mp4" type="video/mp4">
+      </video>
+      <div class="caption">كلام من قلبي ليكي 💌</div>
+      <button onclick="next(8)">التالي 🎤</button>
+    </div>
+  </div>
+
+  <!-- الفيديو التاني -->
+  <div id="slide8" class="hidden">
+    <div class="box">
+      <video controls poster="https://i.ibb.co/Y4C5wXJG/Whats-App-Image-2025-11-23-at-12-04-50-AM-3.jpg">
+        <source src="https://files.catbox.moe/cwtirj.mp4" type="video/mp4">
+      </video>
+      <div class="caption">الأغنية دي ليكي يا روحي 🎶❤️</div>
+      <button onclick="next(9)">التالي 🎧</button>
+    </div>
+  </div>
+
+  <!-- الريكورد الصوتي -->
+  <div id="slide9" class="hidden">
+    <div class="box">
+      <audio controls style="width:100%;margin:25px 0;">
+        <source src="https://files.catbox.moe/phewb8.ogg" type="audio/ogg">
+        <source src="https://files.catbox.moe/phewb8.ogg" type="audio/mpeg">
+      </audio>
+      <div class="caption">سمّعي صوتي بيقولك بحبك 💕</div>
+      <button onclick="next(10)">التالي 💍</button>
+    </div>
+  </div>
+
+  <!-- الرسالة النهائية -->
+  <div id="slide10" class="hidden">
+    <div class="box">
+      <div class="final-love">
+        يا أجمل حاجة حصلتلي في الدنيا..<br><br>
+        أنا غلطت وندمان أوي.. من غيرك أنا مش عايش<br>
+        لو الدنيا كلها تقف ضدي هفضل ماسك إيدك<br><br>
+        بحبك أكتر من الكلام والزمن والدنيا كلها..<br>
+        وهفضل أثبتلك ده كل يوم باقي عمري 💍💞<br><br>
+        سامحيني يا روحي.. وخلينا نرجع زي الأول وأحسن 🥹❤️
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function next(n){
+  document.querySelectorAll('#main > div').forEach(d => d.classList.add('hidden'));
+  document.getElementById('slide'+n).classList.remove('hidden');
+}
+</script>
+</body>
+</html>
